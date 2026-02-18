@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding:0;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+}
+.container{
+    border:5px solid blueviolet;
+    width: 25rem;
+    height: 25rem;
+    position: relative;
+}
+.container-1{
+    border: 3px solid chartreuse;
+    width: 5em;
+    height: 5em;
+    position: absolute;
+    right: 0;
+     bottom: 100px;
+    background-color: chartreuse;
+
+}
+.contant{
+    border: 5px solid palevioletred;
+        width: 55vmin;
+    aspect-ratio: 1;
+        position: relative;
+        margin: 30px 0;
+        background-image: linear-gradient(to top right,rgba(143, 112, 216, 0.8),rgba(0, 255, 119, 0.8));
+        border-radius: 20px;
+        position: relative;
+        left: 20px;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    border: 2px solid salmon;
+    background-color: plum;
+    position: absolute;
+    /*child ko position absolute dene se sab ek line mai aa gye
+    bydefault which is top left sabse last walla upper hai and aur sabhi 
+    nichhe hidde hai*/
+    
+    
+}
+/*parent ko hum always position relative dete hai anur 
+children ko position absolute dete hai */
+.box1{
+    z-index: 1;
+    background-color:rgba(238, 232, 170, 0.89);
+    top: 0;
+    right: 0;
+}
+.box2 {
+    background-color: rgba(0, 139, 139, 0.518);
+    left: 0;
+    bottom: 0;
+}
+.box3 {
+    background-color: rgba(184, 135, 11, 0.463);
+    right: 0;
+    bottom: 0;
+}
+.box5 {
+    background-color: rgba(6, 172, 250, 0.463);
+    left: 150px;
+    top: 150px;
+    
+    
+    
+}
+/*we have to study about position fixed aur position sticky*/

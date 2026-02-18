@@ -1,0 +1,68 @@
+/*💖💖💖💖💖💖We study about Anchor states In Css💗💗💗💗💗💗💗*/
+/* 1)Link("a:link")
+2)Visited("a:visited")  ye ek serial order mai hi likhna h so hum aise vhi
+3)Hover("a:hover")        
+4)Active("a:active")
+learn kar sakte h like LVHA(love hoa)  
+*/
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+}
+
+h1{
+    width: 500px;
+    font-size: 45px;
+    text-transform:capitalize;
+    position: relative;
+    top:60px;
+    left: 30px;
+    text-shadow: 0px 0px 10px blue,0px 0px 10px yellowgreen ,0px 0px 10px blue;
+   /* box-shadow: inset 0px 0px 0px 20px red , inset 0px 0px 60px 70px yellowgreen; */
+    filter: drop-shadow(0px 0px 30px hotpink);
+}
+.hero{
+    width: 600px;
+    margin-top: 30px;
+    padding: 70px;
+
+}
+p{
+    font-size: 20px;
+}
+.hero a{
+    font-size: larger;
+        font-weight: 600;
+        text-decoration: none;
+        border: 2px solid rgb(239, 234, 234);
+        background-color: whitesmoke;
+        letter-spacing: 1px;
+        border-radius: 5px;
+        padding: 5px;
+        position: relative;
+        top: 30px;
+        
+
+}
+.image{
+    background-image:url("img.png");
+    width: 500px;
+    height: 700px;
+    background-repeat: no-repeat;
+    position: relative;
+    left: 900px;
+    bottom: 400px;
+}
+.hero a:visited{
+    color:olive/*anchor tag ka color change ho jayega click karne ke baad*/
+
+}
+.hero a:hover{
+    color: blue;
+}
+.hero a:active{
+    color:  #f31559;/*click kare rakhe rehne pe text ka color change ho jata hai*/
+}

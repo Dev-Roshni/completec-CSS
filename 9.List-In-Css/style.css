@@ -1,0 +1,94 @@
+/*we study about 1) List-style-type 2)list-style-position 3)list-style-image 4)list-style-property*/
+*{
+    box-sizing: border-box;
+}
+h1{
+    width: 500px;
+    text-align: center;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    margin: 25px auto;
+    font-size: 60px;
+   /* filter: drop-shadow(0px 0px 10px red) drop-shadow(0px 0px 10px pink) ; */
+    box-shadow: 0px 0px 10px 5px #ffb000, inset 0px 0px 10px 20px  red ,inset 0px 0px 40px 30px orange
+
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(to bottom , #5b697a 0% ,#5b697a 50%),
+    linear-gradient(to top left,hotpink 0% , rgb(241, 12, 127) 50%);
+background-size: 100% 50% , 100% 50%;
+background-repeat: no-repeat;
+}
+.custom-list {
+    list-style-type: square;
+    list-style-position: inside;
+    font-size: 25px;
+    font-weight: 600;
+    border-style: none;
+    text-decoration-style: none;
+
+}
+.list{
+    width: 400px;
+    height: auto;
+    background-color: white;
+    border: 3px solid whitesmoke;
+    border-radius: 40px;
+    margin: 25px auto;
+    padding-left: 30px;
+    padding-top: 30px;
+    font-size: 25px;
+    font-weight: 800;
+    box-shadow:  0px 0px 60px 5px rgba(163, 27, 213, 0.995), inset 0px 0px 0px 20px red, 0px 0px 10px 10px rgb(241, 12, 127);
+filter: drop-shadow(2px 2px 25px rgb(236, 7, 152)) drop-shadow(2px 2px 5px orangered);
+
+    
+}
+
+.decoration1{
+    width: 280px;
+    border: 1px solid mediumvioletred;
+    list-style-position: outside;
+    margin-bottom: 15px;
+    list-style-type:square;
+   /* list-style-image: url("mario.gif"); */
+    
+}
+
+.decoration2 {
+    width: 238px;
+    margin-bottom: 10px;
+    border: 1px solid red;
+    list-style-position: outside;
+    /*list-style-image: url("flower.jpg");*/
+}
+
+/*we can set image on the position of bullets */
+.flower> ul {
+    list-style-type: none;
+        /* default bullets remove */
+        padding: 0;
+            margin: 0;
+}
+ .flower ul li {
+    width: 80px;
+    height: 80px;
+    background-image: url("flower.jpg");
+    /* apni image lagao */
+    background-repeat: no-repeat;
+    /* repeat na ho */
+    background-position:left center;
+    /* left + center vertically */
+    background-size:100px 100px;
+    /* image ka fixed size */
+
+    padding-left: 100px;
+    padding-top: 30px;
+    /* image ke liye space banao */
+    margin: 21px 0;
+    /* line spacing */
+}
+/******************************************************************/

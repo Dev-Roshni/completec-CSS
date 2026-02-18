@@ -1,0 +1,94 @@
+body{
+    width: 100vw;
+    height: 100vh;
+
+}
+h1{
+    font-size: 3em;
+    text-align: center;
+    text-shadow: -2px 2px 5px orangered;
+    text-decoration-style: dotted;
+    text-transform: uppercase;
+}
+.box{
+    background-color: darkseagreen;
+    font-size: 30px;
+}
+.box1{
+    width: 30vw;
+    height: 20vh;
+    color: rgb(179, 255, 3);
+    padding: 10px;
+    margin: 10px;/*content ke bahar ka area*/
+    border: 6px solid salmon;
+    border-style: dashed;
+   /* border-radius: 50%; circle ban jayega*/
+
+}
+.box2{
+    color: deeppink;
+    width: 30vh;
+    height: 10vw;
+    text-align: center;
+    margin: 20px;
+   border: 5px double orangered;
+   border-radius: 100px 20px 450px 10px;
+   /*top ,left, bottom-left ,bottom-right*/ 
+}
+.pera{
+    color: rgb(244, 8, 87);
+    font-size: 20px;
+    width: 40vw;
+    min-height:60px;
+    text-align: center;
+   /* border: 3px solid sandybrown;*/
+    position: relative;
+    left:550px ;
+    bottom: 380px;
+    border-color: chartreuse;
+    border-style: dotted double;
+    border-width: 9px
+    
+}
+/*hum single-single bhi likh sakte hai like
+.border-width:14px;
+.border-style:solid;
+.border-color:red;
+border-top:10px solid blue;
+border-bottom:10px double red;
+border-left:10px dotted pink;
+*/
+.circle{
+    text-align: center;
+    display: grid;
+    place-items: center;
+    width: 300px;
+    height: 300px;
+    border: 5px solid brown;
+    border-radius: 50%;
+    /*circle mai color bharne ke liye */
+    background-image: linear-gradient(
+         to  top right ,
+    #051937,#004d7a,#008793,#00bf72, #a8eb12 , rgb(0, 162, 255)
+    );
+   /* background-color: #a8eb12; */
+   position: relative;
+   bottom: 400px;
+   left: 300px;
+}
+
+.square{
+    border: 4px solid yellowgreen;
+    background-color: salmon;
+    width: 200px;
+    height:200px;
+    position:relative;
+    bottom: 600px;
+    color: white;
+    text-align: center;
+        display: grid;
+        place-items: center;
+        background-image: linear-gradient(to top right,
+                    #051937, #004d7a, #008793, #00bf72, #a8eb12 ,rgb(251, 5, 128)
+                    );
+}

@@ -1,0 +1,109 @@
+🔶 What are Pseudo-elements?
+
+Pseudo-elements CSS ka part hote hain jo HTML ke kisi part ko style karne dete hain bina us HTML ko change kiye.
+Jaise:
+🔴Kisi element ke starting ya end mein kuch add karna
+🟠Sirf pehla letter ya first line style karna
+🟢Input ke andar ka placeholder style karna
+🟡User ke select kiye gaye text ko style karna
+
+🔸✨ Basic Syntax:
+selector::pseudo-element {
+  property: value;
+}
+❤️‍🩹💗Double colon :: use hota hai pseudo-element ke liye
+✅ 1). ::before → Kisi element ke start mein kuch dikhana
+👉Example:
+<p>Mera naam Priya hai</p>
+css:
+p::before {
+  content: "👧 ";
+  color: red;
+}
+🧠 Output: 👧 Mera naam Priya hai
+
+📌 Use: Jab hume koi icon ya text paragraph ke start mein dikhana ho.
+
+✅ 2). ::after → Kisi element ke end mein kuch dikhana
+👉Example
+<p>Main padhti hoon</p>
+css:
+p::after {
+  content: " 📘";
+  color: blue;
+}
+🧠 Output: Main padhti hoon 📘
+📌 Use: Jab hume paragraph ke baad kuch symbol ya emoji dikhana ho.
+
+✅ 3). ::first-letter → Sirf pehla letter style karo
+Example:
+<p>Hello everyone!</p>
+css:
+p::first-letter {
+  font-size: 30px;
+  color: green;
+}
+🧠 Output: Hello everyone! (H bada aur green hoga)
+📌 Use: Magazine-style paragraph banane ke liye.
+
+✅ 4). ::first-line → Sirf pehli line style karo
+
+p::first-line {
+  font-weight: bold;
+  color: purple;
+}
+📌 Use: Jab long paragraph ho, aur sirf pehli line ko highlight karna ho.
+
+🧠 Note: Ye ussi text pe kaam karega jisme multiple lines ban rahi ho.
+
+✅ 5). ::placeholder → Input ke andar likha placeholder text style karo
+Example:
+<input type="text" placeholder="Apna naam likho">
+
+ input::placeholder {
+  color: grey;
+  font-style: italic;
+}
+📌 Use: Form field mein hint text ko design karne ke liye.
+
+✅ 6). ::selection → Jab user text select karta hai, us selection ko style karo
+Example:
+p::selection {
+  background-color: yellow;
+  color: red;
+}
+🧠 Jab user paragraph ka kuch hissa mouse se select karega, to wo yellow background aur red text mein dikhai dega.
+
+✅ 7). ::marker → List ke bullet/number ko style karo
+Example:
+html
+Copy code
+<ul>
+  <li>Milk</li>
+  <li>Bread</li>
+</ul>
+👉🏻css:
+li::marker {
+  color: orange;
+  font-size: 20px;
+}
+🧠 Bullet points orange aur bade ho jaayenge.
+
+✅ 8). ::backdrop → Modals ke peeche ka background
+css
+::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+📌 Ye tab kaam karta hai jab koi dialog box ya modal khula hota hai. Iska background dim ho jata hai.
+
+🔁 Quick Summary 
+Pseudo-element                                                                     	Kya karta hai?
+::before                                                                         	Element ke pehle kuch dikhata hai
+::after                                                                         	Element ke baad kuch dikhata hai
+::first-letter                                                                  	Sirf pehla letter style karta hai
+::first-line	                                                                    Sirf pehli line style karta hai
+::placeholder	                                                                    Input field ke andar ka text style karta hai
+::selection	                                                                        User ke select kiye text ko style karta hai
+::marker	                                                                        Bullet points ya numbers ko style karta hai
+::backdrop	                                                                        Dialog box ke peeche ka area style karta hai
+

@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;/*horizontal scroll bar se bachata h iske through horizontal scroll bar nahi aata h*/
+}
+html{
+    /*font-size: 10px;*/
+    color: black;
+}
+
+.box{
+    border: 2px solid blue;
+    width:  500px;
+    margin: auto;/*bichh mai aa jayega div*/
+    background-color: rgba(249, 7, 128, 0.626);
+    
+}
+
+.box1 {
+    border: 2px solid blue;
+    width: 80vw;
+    margin: 23px auto;
+    /*top-bottom se 23px and left right se Auto*/
+    background-color: aquamarine;
+    font-size: 15px;
+    min-height:50vh ;/*content ho ya na ho minimum hight 50vh maximum kitna bhi ho sakta h content pe depend karta h*/
+    
+
+
+}
+.box1 p{
+   /* font-size: 2rem; root element ke font size ye jo ki 10px h uska 2guna(2x) 10*2=20px*/
+/*root html ke hisab se font size ko fix karta h  goto the html font size jo html ka font size h usi according ye adjest hoga*/
+    font-size: 1.5em;
+    /* Em parent ka doguna font size leta h aur iska parent box1 h aur uska font 15px h to iska font size 2em means 15*2=30px* ho jayega
+     if 12px font size aur 3em child ka font size to actual font size of child is 12px*3=36px */
+}
+/*Another box*/
+
+.font-size{
+    box-sizing: border-box;
+    background-color: cadetblue;
+    color: burlywood;
+    font-size: 27px;
+   /* width:100vmin; = 100vmin means 100vh height*/
+    box-sizing: border-box; 
+    margin:25px auto;
+    border: 3px solid sandybrown;
+    margin: 23px auto;
+    width: 80vw;
+
+}

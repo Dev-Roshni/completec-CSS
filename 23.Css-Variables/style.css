@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    width: 60vw;
+    height: 100vh;
+}
+
+h1 {
+    padding: 40px;
+    text-align: left;
+    font-size: 35px;
+    text-transform: uppercase;
+    margin-top: 50px;
+    color: white;
+    filter: drop-shadow(0px 0px 30px rgb(246, 3, 52)) drop-shadow(0px 0px 20px orange);
+    position: relative;
+    top: 100px;
+    left: 80px;
+    letter-spacing: 2px;
+    word-spacing: 5px;
+
+}
+
+/**** pseudo element using before pseudo element hum bina html mai change kiye 
+aapne text ke aage kuchh aur bhi likh sakte h ::before and same fore ::after ***************/
+h1::before {
+    content: "We study about";
+    position: absolute;
+    bottom: 80px;
+    left: 20px;
+    font-size: 20px;
+    color: crimson;
+    letter-spacing: 2px;
+}
+
+h1::after {
+    content: "";
+    position: absolute;
+    left: 230px;
+    bottom: 80px;
+    width: 18%;
+    border: 4px solid blue;
+
+}
+
+.container {
+    margin: 50px;
+    width: 400px;
+    position: relative;
+    top: 70px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+}
+
+.link {
+    width: 180px;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    border: 4px solod white;
+    background-color: azure;
+    border-radius: 20px;
+    position: relative;
+    top: 40px;
+    left: 60px;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px;
+    box-shadow: 0px 0px 20px 10px rgba(238, 5, 51, 0.866), 0px 0px 20px 15px rgb(10, 10, 201);
+
+    &:visited{
+        color: olive
+                /*anchor tag ka color change ho jayega click karne ke baad*/
+
+    }
+    &:hover{
+        color: rgb(246, 3, 52);
+            box-shadow: inset 0px 0px 20px 10px rgba(203, 238, 5, 0.866), inset 0px 0px 30px 15px red;
+    }
+    &:active{
+        color: rgb(5, 70, 247);
+            /*click kare rakhe rehne pe text ka color change ho jata hai*/
+
+    }
+}
+.image {
+
+    position: relative;
+    left: 600px;
+    bottom: 260px;
+        transition: transform 2s linear;
+        transform-style: preserve-3d;
+        perspective: 100px;
+}
+.image:hover{
+  /* transform: scale(0.6);*/
+    transform: rotatey(180deg);
+}
+
+/*************************/
+.fancy {
+    position: relative;
+    bottom: 250px;
+    left: 50px;
+    color: palevioletred;
+    text-transform: uppercase;
+}
+
+.hero {
+    font-size: 35px;
+    position: relative;
+    bottom: 35px;
+    left: 200px;
+}
+
+.fancy::before {
+    font-family: "Font Awesome 6 Brands";
+    /* Brand icon ke liye */
+    content: "\f13c";
+    /* HTML5 icon ka Unicode */
+    display: inline-block;
+    margin-right: 8px;
+    animation: beat 1s infinite;
+
+}
+
+/***************variables in css**********************/
+:root
+{
+    /*Variable banane ka rule */
+
+    --main-color: rgb(252, 7, 64);
+    --font-color:darkblue;
+    --timepass-color:rgb(228, 22, 218);
+    --fontsize:40px;
+ 
+}
+body{
+  /*  Variable ko use karne ka tarika*/
+    color: var(--timepass-color);
+}
+/*
+h1{
+    font-size: var(--fontsize);
+}
+ */

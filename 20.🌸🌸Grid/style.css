@@ -1,0 +1,211 @@
+/*important not :
+1)justify-items: center;  content horizontally center 
+2)align-items: center; content vertically center */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    min-height: 100vh;
+    
+    
+   
+}
+h1{
+    color: crimson;
+    font-size: 40px;
+    font-weight: 500;
+    font-style: italic;
+    margin: 30px  auto;
+    filter: drop-shadow(0px 0px 7px rgb(233, 8, 45)) drop-shadow(0px 0px 5px palevioletred) ;
+        display: flex;
+            justify-content: center;
+}  
+    
+.grid-container{
+    width: 80%;
+ 
+        margin: 100px auto;
+        background-color: palevioletred;
+        color: black;
+        box-shadow: 0px 0px 25px 10px rgb(120, 88, 104);
+    /***********grid start here***********/
+        display: grid;
+        grid-template-rows: repeat(3,150px);
+        grid-template-columns: repeat(3, minmax(250px, 1fr));
+        gap: 30px;
+        grid-auto-rows: 150px;
+        /*grid-auto-row means jo bhi extra row create hoga ose automaticlly hi 150px ka width mil jayega*/
+        
+ 
+   
+}
+/*grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+Yeh line ek responsive grid banati hai jisme: 
+👉🏻Columns auto-adjust hote hain screen size ke according. Har column ki width kam se kam 150px hogi,
+👉🏻Aur maximum width 1fr tak stretch kar sakti hai.
+*/
+
+@media (width<1200px){
+    .grid-container{
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+
+    }
+
+}
+
+.item{
+    display: grid;
+        place-items: center;
+        text-transform: uppercase;
+        font-size: 20px;
+        font-weight: 600;
+        color: white;
+      /*  height: 150px; */
+        border-radius: 8px;
+}
+.item-1{
+    background-color: yellowgreen;
+  /*  grid-row: 1/2;  grid-row and grid-column ko hum ek line mai grid-area ke help se likh sakte h*/
+  /*  grid-column: 2/3;*/
+
+
+}
+.item-2 {
+    background-color: darkblue;
+}
+.item-3 {
+    background-color: darkcyan;
+}
+.item-4 {
+    background-color: darkmagenta;
+}
+.item-5 {
+    background-color: peru;
+}
+.item-6{
+    background-color: seagreen;
+}
+/**************************grid2*******************************/
+.grid-container1{
+    width: 70%;
+    margin: 100px auto;
+        background-color:darkslategrey;
+        color: black;
+        box-shadow: 0px 0px 25px 10px rgb(120, 88, 104);
+        /***********grid start from here*******************/
+        display: grid;
+        grid-template-rows: repeat(3,150px);
+      /*  grid-template-columns: repeat(3,1fr);
+       Matlab: 3 columns banao, dono equal width wale, aur dono 1fr lenge.*/
+        gap: 30px;
+       align-items:stretch;/*Vertical alignment har cell ke andar*/
+              justify-items:stretch ; /*Horizontal alignment har cell ke andar */
+            /*  grid-template-columns:2fr  max-content repeat(2,1fr) ;
+              min-content (jitna chhota ho sake, utna hoga) */
+              /*💗💗💗💗💗for responsive layout💗💗💗💗💗*/
+     /*   grid-template-columns: 1fr minmax(150px, 1fr) repeat(2, 1fr);  */
+      
+        grid-template-columns: repeat(auto-fill, minmax(150px,1fr)); 
+         grid-auto-rows: 150px;
+                
+}
+/*grid-template-columns: 2fr max-content repeat(2, 1fr);
+Matlab: Grid mein 4 columns banenge. Unka size kya hoga? Wo depend karega in values pe:
+ grid-template-columns: 2fr ➝ 1st column 
+ max-content ➝ 2nd column 
+ repeat(2, 1fr) ➝ 3rd & 4th column
+
+*/
+
+.container{
+    font-size: 20px;
+        font-weight: 600;
+        text-align: center;
+        display: grid;
+        place-items: center;
+
+}
+.container-1{
+    background-color: darkblue;
+
+}
+.container-2 {
+    background-color: purple;
+
+}
+.container-3 {
+    background-color:olive;
+
+}
+.container-4 {
+    background-color: greenyellow;
+
+}
+.container-5 {
+    background-color: deeppink;
+
+}
+.container-6 {
+    background-color: springgreen;
+
+}
+.container-7 {
+    background-color: seagreen;
+
+}
+.container-8 {
+    background-color: orangered;
+
+}
+.container-9 {
+    background-color: orchid;
+
+}
+
+/**************************grid-3*******************************/
+.grid-container2 {
+    width: 60%;
+    margin: 100px auto;
+    background-color:darkseagreen;
+    color: black;
+    box-shadow: 0px 0px 25px 10px rgb(120, 88, 104);
+    /*************grid start from here*****************/
+    display: grid;
+    grid-template-rows: repeat(2,150px);
+   grid-template-columns: repeat(2,1fr); 
+    /*explicit grid jo pehle se hi defined ho but implicit grid ek new row creat ho jaye if hum kisi bhi item ka size yadi badha dete h to */
+    grid-auto-rows: 150px;/*if jo bhi implicit grid bane use automatically 150px ka space mil jaye*/
+  gap: 30px;
+    
+
+}
+.box{
+    font-size: 20px;
+        font-weight: 600;
+        text-align: center;
+        display: grid;
+        place-items: center;
+
+}
+.box-1{
+    background-color: darkslategray;
+   /* grid-row:1/2 ;
+    grid-column:1/3;*/
+}
+.box-2 {
+    background-color: crimson;
+    grid-row:1/2;
+    /*grid-row and grid-column help to replace the item places in the grid container*/
+    grid-column: 1/2;
+}
+.box-3 {
+    background-color: darkorange;
+}
+.box-4 {
+    background-color: darkturquoise;
+}
+

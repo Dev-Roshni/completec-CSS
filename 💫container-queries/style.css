@@ -1,0 +1,49 @@
+/* Container Queries? just like media queries 
+container-type:normal
+container-type:size
+container-type:inline-size*/
+body{
+    height: 100vh;
+    background-color: #191717;
+}
+.container, 
+.media{
+    max-width: 800px;
+    height: auto;
+    border:5px solid#ffb000;
+
+    &div{
+        display: grid;
+        grid-template-columns: 1fr 0.5fr;
+        align-items: center;
+        
+    }
+
+}
+.container{
+    container-type:inline-size ;
+    container-name:changekaro;
+}
+.img{
+    width: 100%;
+    height: auto;
+}
+h1{
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-size: 32px;
+    text-decoration: -3px 10px 10px rgba(249,141,141,0.2);
+    animation: floatig 2s linear infinite alternate;
+}
+@container changekaro (width <= 600px){
+    :is(.media,.container) div{
+        grid-template-columns: 1fr;
+    }
+    h1{
+        color: palevioletred;
+        text-transform: uppercase;
+        padding: 20px 0;
+    }
+}

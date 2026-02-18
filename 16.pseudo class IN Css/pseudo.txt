@@ -1,0 +1,43 @@
+👉🏻🔹 Types of Pseudo-classes (Examples ke sath)
+1.✨ User Interaction (state)
+/*💖💖💖💖💖💖💖WE study about these topic💖💖💖💖💖💖*/
+1):hover
+2):first-child
+3):last-child
+4):nth-child(n)
+5):first-of-child
+6):last-of-child
+
+Ye tab work karte hain jab user kisi element ke sath interact kare.
+✨✨✨💗💗
+1):first-child
+💎Selects the first child of a parent.
+Matlab: Parent ke andar jo sabse pehla element hoga, usko select karo.
+Chahe wo <p> ho, <h1> ho, <li> ho… koi bhi tag ho.
+p:first-child {
+  color: blue;
+}
+
+2):last-child
+🟢Selects the last child of a parent.
+👉 Matlab: Parent ke andar jo sabse last element hoga, usko select karo.
+Yahan bhi tag name matter nahi karta, bas position matter karti hai.
+p:last-child {
+  color: red;
+}
+
+3):nth-child(n)
+🟢Selects the nth child of a parent.
+li:nth-child(2) {
+  color: green;
+}  /* 2nd list item */
+💥💥You can also use:
+💎odd → 1st, 3rd, 5th ...
+💎even → 2nd, 4th, 6th ...
+
+4):not(selector)
+🟢Jo bhi selector diya hai uske alawa sab ko style lagata hai.
+p:not(.special) {
+  color: gray;
+}
+

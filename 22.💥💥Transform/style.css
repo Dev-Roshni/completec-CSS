@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+}
+.container{
+    width: 100vh;
+     height: 60vw;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    gap: 20px;
+    border: 5px solid black;
+
+}
+.image{
+    width: 350px;
+    height: auto;
+    margin-bottom: 100px;
+     box-shadow: 0px 0px 5px 5px darkorange, 0px 0px 8px 10px palevioletred;
+     transition: translate ,scale;
+    transition-duration: 2s;
+        transition-timing-function: linear;
+        transition-delay: 0.5s;
+
+     
+}
+.image:hover{  
+ /*   transform: translate(500px); hum aise bhi likh sakte hai👇*/
+ translate:500px;
+    filter: brightness(110%) hue-rotate(180deg) saturate(200%);
+    scale: 1.5;/*size bdhaane ke liye use hota h*/
+ /*aise bhi likh sakte h */
+ transform: scale(1.5);    
+
+}
+.image1{
+    width: 350px;
+        height: auto;
+   /* filter: brightness(150%) saturate(10) hue-rotate(110deg) ;*/
+    position: relative;
+    top: 250px;
+    right: 360px;
+    box-shadow:0px 0px 2px 10px palevioletred ,0px 0px 1px 15px deeppink;
+    transition: all 2s linear;
+}
+.image1:hover{
+
+filter: brightness(150%) saturate(10) hue-rotate(110deg) ;
+/*transform: scale(0.5); for zooming effect 0.5 pichhe jayega image*/
+transform: scale(0.7) rotate(10deg) translatex(100px)  ;
+
+/* transform: rotate(60deg);
+transform-origin: top right; use to ki rotation kis corner se hoga top left,top right, bottom left , bottom right,left,right etc*/
+
+}
+.image2{
+    width: 350px;
+        height: auto;
+        position: relative;
+        bottom: 220px;
+        left: 360px;
+        box-shadow: 0px 0px 2px 10px palevioletred, 0px 0px 1px 15px deeppink;
+        transition: all 2s linear;
+        margin-bottom: 200px;
+        transition: all 2s linear;
+
+}
+.image2:hover{
+    transform: skew(-40deg,30deg) scale(1.5);
+
+}
+

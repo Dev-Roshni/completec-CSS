@@ -1,0 +1,116 @@
+🔹 What is the filter property in CSS?
+The filter property allows you to apply graphic effects such as blurring, color shifting, or drop shadows to an element.
+
+✅ Mostly used on images, backgrounds, or other elements for UI effects.
+👉  Basic Syntax
+selector {                                 
+  filter: function(value);
+}
+img {
+  filter: blur(5px);
+}
+✨✨You can also combine multiple filters:
+img {
+  filter: grayscale(100%) brightness(120%) contrast(110%);
+}
+
+✅ 1). blur() – Dhundhla karna
+📌 Kya karta hai?
+Image ya element ko dhundhla (blurry) kar deta hai.
+📌 Range:
+blur(0px) = no blur (original)
+
+Jitna zyada px doge, utna blurry hoga
+
+2)👉🏻 ✅ 2. brightness() – Ujala ya andhera banana
+📌 Kya karta hai?
+Image ki roshni (lightness) badhata ya ghatata hai.
+
+Adjusts brightness.
+
+🟢100% = original
+🔴 >100% = zyada bright (ujala)
+🟡 <100% = dark (andhera)
+
+✅ 3). contrast() – Light aur dark ke beech fark
+📌 Kya karta hai?
+Image me contrast badhata hai (black-white ya color fark).
+
+📌 Range:
+🟠100% = normal
+🟢>100% = zyada contrast (sharp)
+🔴<100% = kam contrast (dull)
+filter: contrast(value);
+value ek number ya percentage ho sakti hai.
+
+💥100% (1) → normal (koi change nahi).
+💥>100% → contrast zyada ho jata hai (colors aur bright/dark lagte hain).
+💥<100% → contrast kam ho jata hai (colors dull ya grayish lagte hain).
+💥0% → completely gray (bilkul colorless ho jata hai).
+
+
+✅ 4). grayscale() – Black & white banana
+📌 Kya karta hai?
+👉Image ko black & white me convert karta hai.
+📌 Range:
+🟠0% = original
+
+🟢100% = full grayscale
+
+✅ 5). invert() – Rangon ka ulta karna
+📌 Kya karta hai?
+Image ke colors ka ulta kar deta hai (negative photo jaise).
+Exray look deta h 
+📌 Syntax:
+filter: invert(100%);
+📌 Range:
+🟠0% = normal
+
+🟡100% = full inverted
+
+✅ 6). saturate() – Rangon ko tez banana
+📌 Kya karta hai?
+Image ke colors ko strong ya dull banata hai.
+
+📌 Syntax:
+filter: saturate(200%);
+📌 Range:
+🟡100% = original
+
+🟢<100% = dull colors
+
+🔴>100% = bright colors
+
+✅ 7. sepia() – Purana photo effect
+📌 Kya karta hai?
+Image ko brownish purana look deta hai (old film style).
+
+📌 Syntax:
+filter: sepia(100%);
+📌 Range:
+🔴0% = no effect
+
+🟡100% = full sepia
+
+✅ 9. hue-rotate() – Color ghumana
+📌 Kya karta hai?
+Image ke colors ko rotate karta hai color wheel par.
+image ke original color ko change kar ke another color de deta h
+
+📌 Syntax:
+filter: hue-rotate(90deg);
+📌 Range:
+Angle in degrees (0deg – 360deg)
+✨use=Color changing, creative effects, color-shifting animation.
+
+✅ 6. opacity() – Transparency
+📌 Kya karta hai?
+Element ko transparent banata hai.
+📌 Syntax:
+filter: opacity(60%);
+📌 Range:
+100% = fully visible
+0% = fully invisible
+
+
+

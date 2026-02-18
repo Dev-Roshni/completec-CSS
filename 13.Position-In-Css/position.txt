@@ -1,0 +1,112 @@
+/********************POSITION-IN-CSS****************************/
+✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨
+position ek CSS property hoti hai jo batati hai ki kisi element ko 
+HTML page par kahan aur kaise place karna hai. Ye element ka normal
+ flow se bahar nikal kar custom jagah pe set karne ke liye use hoti hai.
+✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨
+
+🧠 Socho ek post-it note (chhota yellow paper) tumhare screen par kahi chipka hai. Usse tum upar, neeche, daayein, baayein le ja sakti ho.
+
+💎 position: absolute; ka matlab hai ki tum box ko screen ke kisi bhi kone pe le jaa sakti ho.
+
+💎 top: 50px → 50px upar se niche aayega.
+
+💎 left: 100px → 100px baayein se daayein jaayega.
+
+➤ position: static | relative | absolute | fixed | sticky;
+✅ Related Properties:📌 top : Element kitna upar se niche aaye
+📌 left = Element kitna left se right jaaye
+📌 Right = Element kitna right se left jaaye
+📌 Bottom = Element kitna neeche se upar aaye
+
+✨✨ ye property jab kaam Aati h Jab ✨✨✨✨
+.Position : relative/absolute/fixed ho
+
+📌💗💗💖💖 Note: top/left/right/bottom ka koi effect nahi hota jab position: static hota hai.
+
+ 🟢 1. position: static (Default)
+📌 Kya hota hai:
+. Ye default position hoti hai kisi bhi element ki.
+
+. Element normal flow mein hota hai (line by line).
+
+. Iske saath top, left,right,bottom  work nahi karte.
+
+✅ Kab use hota hai:
+➡️➡️ Jab tumhe koi extra positioning nahi chahiye.
+
+➡️➡️ Normal layout mein use hota hai.
+
+🟢 2. position: relative
+📌 Kya hota hai:
+/*******************relative mai hum image ko to move kar sakte hai but vo 
+pehle jaha place tha vo position vaisa hi rhega other element uska place nahi lega********************************/
+
+. Element apni original jagah se thoda move hota hai.
+
+. Space wahi rehta hai, sirf dikhne wali cheez move hoti hai.
+
+✨✅ Use case: Jab kisi element ko thoda sa adjust karna ho uski actual jagah se.
+
+top, left, right, bottom use kiya ja sakta hai.
+
+🟢 3. absolute
+🧠Jab kisi element ko position: absolute diya jaata hai, to wo apne closest positioned ancestor ke according move karta hai — yaani jo bhi uske upar position: relative, absolute, fixed, ya sticky laga ho.
+Agar koi aisa parent hi nahi mila, to wo poore page (body) ke according position leta hai.
+
+💬 Easy Hindi Summary:
+position: absolute ka matlab hota hai — “Main apne aas paas ke kisi positioned parent ke hisaab se set ho jaaunga.”
+
+Agar parent me position: relative laga hoga, to usi ke andar set hoga.
+
+Agar nahi laga hoga, to page ke top-left corner se set hoga.
+
+Ye normal flow se alag ho jaata hai, isliye doosre elements par koi effect nahi padta.
+
+
+🟢 4. fixed
+
+. Ye viewport ke according place hota hai (viewport = visible area of screen).
+
+. Scroll karne par bhi element wahi ka wahi rehta    hai.
+
+✅ Kab use hota hai:
+ Use case: Navbar, chat button, back-to-top button, etc.
+
+ 🟢 4. sticky
+
+ 🔷 "Main normal flow mein hoon, lekin jab main scroll ke saath top pe pahuch jaunga, tab main chipak jaunga (fixed ban jaunga temporarily)."
+
+sticky behaves like relative normally, but becomes fixed after scrolling.
+
+/****************************************************************************/
+
+🔑 5 Types of Position in CSS
+Position Type                    	Moves With Page Scroll?	          Controlled by top/left/right/bottom?	                 Reference Point
+static	                              ✅ Yes	                               ❌ No	                                            Default flow
+relative	                           ✅ Yes	                          ✅ Yes	                                          Its original position
+absolute	                           ❌ No	                              ✅ Yes                                      	Nearest positioned parent
+fixed	                              ❌ No	                             ✅ Yes	                                        Browser window (viewport)
+sticky                            	✅ Yes (until stuck)                	✅ top only	                                  Based on scroll position
+
+✨✨Property	                  Moves element
+top: 20px	                      20px down
+left: 30px	                      30px right
+right: 10px	                     10px left (only if width is set)
+bottom: 50px	                 50px up
+
+📌 1. top: 0 ka matlab:
+
+Yeh element apne reference point (usually parent) ke top edge se 0px distance pe chipak jaayega.
+
+📌 2. left: 0 ka matlab:
+Yeh element apne parent ke left edge se 0px par aajayega (bilkul left me chipak jaayega).
+
+📌 3. right: 0 ka matlab:
+Yeh element parent ke right side se chipak jaayega. But yaad rahe: right: 0 hone par element right se lagta hai.
+
+.
+
+📌 4. bottom: 0 ka matlab:
+Yeh element parent ke bottom (neeche) se chipak jaayega.
+

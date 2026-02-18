@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 50vw;
+    background-color:black;
+    color: white;
+}
+
+h1 {
+    width: 600px;
+    font-size: 45px;
+    text-transform: capitalize;
+    position: relative;
+    top: 60px;
+    left: 30px;
+    text-shadow: 0px 0px 10px blue, 0px 0px 10px yellowgreen, 0px 0px 10px blue;
+    /* box-shadow: inset 0px 0px 0px 20px red , inset 0px 0px 60px 70px yellowgreen; */
+    filter: drop-shadow(0px 0px 30px hotpink);
+    text-transform: uppercase;
+}
+.hero {
+    width: 600px;
+    margin-top: 30px;
+    padding: 70px;
+}
+p {
+    font-size: 20px;
+}
+
+.hero a {
+    font-size: larger;
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid rgb(239, 234, 234);
+    background-color: whitesmoke;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    padding: 5px;
+    position: relative;
+    top: 30px;
+
+}
+.image {
+    position: relative;
+    left: 900px;
+    bottom: 400px;
+}
+.list1{
+    width: 700px;
+    height: 600px;
+    font-size: 28px;
+    font-weight: 700;
+    position: relative;
+    bottom: 470px;
+    left: 400px;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    background-color: white;
+    color: black;
+    border-radius: 2%;
+    margin-top: 300px;
+    padding: 50px;
+    filter: drop-shadow(0px 0px 60px rgb(252, 2, 85)) drop-shadow(0px 0px 60px blue);
+    box-shadow: inset 0px 0px 10px 30px rgba(245, 5, 125, 0.881);
+    
+}
+.list {
+    font-size: 28px;
+    font-weight: 700;
+    position: relative;
+    bottom: 500px;
+    letter-spacing: 1px;
+     word-spacing: 3px;
+     position: relative;
+     bottom: 350px;
+     left: 390px;
+}
+.space{
+    height: 10vh;
+}
+/*Descendend selector */
+.list1 .list {
+    color: rgb(253, 4, 191);
+}
+.container li{
+    list-style: none;
+    text-decoration: none;
+    text-align: left;
+}
+div p{
+    color: cadetblue;
+}
+.list1 .container li{    /*descendent selector */
+    color: olivedrab;
+}
+.list1 .container ol > li{  /* Child Combinator (>) */
+    color: rgb(254, 4, 108);
+}
+.list ul p  + li{         /*Adjacent Sibling Combinator (+) p ke turant baad vala sibling pe color lagega */
+    color: orangered;
+
+}
+.list1 .container ul p ~li{     /*General Sibling Combinator (~) p ke sabhi direct sibling pe color affect karega */
+    color: lawngreen;
+}
+
+.list1 .container ul p + li {
+    /*Adjacent Sibling Combinator (+) p ke turant baad vala sibling pe color lagega */
+    color: rgb(254, 1, 254);
+}
+

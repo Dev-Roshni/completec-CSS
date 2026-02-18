@@ -1,0 +1,43 @@
+🎯 What is box-shadow in CSS?
+👉box-shadow is a CSS property that is used to add shadow around HTML elements (like boxes, buttons, cards, etc.).
+It helps to give a 3D effect, depth, and elevation to your designs.
+
+box-shadow: offset-x offset-y blur-radius spread-radius color inset
+
+
+🧠 Simple Meaning of Each Part:
+
+👉Property	                                                            Meaning
+offset-x	                                                Shadow ki horizontal direction (left/right) (negative left or positive right)
+offset-y	                                                Shadow ki vertical direction (up/down)
+blur-radius	                                                 Shadow kitni blurry hogi
+spread-radius	                                             Shadow kitni badi hogi kitna jayada phelega
+color	                                                     Shadow ka color
+inset	                                                     Shadow andar lage ya bahar (optional)
+
+✅ 2. With Spread Radius:
+box-shadow: 5px 5px 10px 3px rgba(0, 0, 0, 0.3);
+3px is the spread: it increases the size of shadow outward.
+
+rgba(0,0,0,0.3) means black color with 30% transparency
+
+✅ 3. Inset Shadow (inside the box):
+box-shadow: inset 3px 3px 5px rgba(0, 0, 0, 0.5);
+📍 inset makes the shadow inside the element, like it's pressed.
+
+✨💖💗  Multiple Shadows:
+You can add multiple shadows separated by commas ,
+box-shadow: 2px 2px 5px red, -2px -2px 5px blue;
+🔍 This will add:
+
+A red shadow to the bottom-right
+A blue shadow to the top-left
+
+🟣 What is drop-shadow?
+drop-shadow is a CSS filter used to create a shadow effect behind an element, like a picture, box, or button.
+It's like a real-life shadow that gives a "lifted" or 3D effect.
+
+filter: drop-shadow(offsetX offsetY blurRadius color);
+
+drop-shadow ka use hum without backgdround images mai jarte h aur usse different different color se
+effective bnate hai

@@ -1,0 +1,56 @@
+✨✨ Css Gradient
+⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕⭕
+
+background mai image pe gradient use karne ke liye=
+background-image: linear-gradient(to right top,
+    rgba(216, 112, 147,0.6),
+    rgba(255, 0, 255,0.6),
+    rgba(0, 139, 139,0.6)
+    ),
+    url("mermaid.jpg");
+    
+💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥
+✅ 3 Types of Gradients in CSS:
+1) Linear Gradient – Seedhe line mein colors change hote hain
+
+2) Radial Gradient – Circle/ellipse form mein colors spread hote hain
+
+3)Conic Gradient – Circular angle ke around colors rotate hote hain (jaise pie chart)
+
+🟩 1. Linear Gradient: linear-gradient()
+🔹 Syntax:
+🟢 background: linear-gradient(direction, color1, color2, ...);
+
+✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨
+🟡 2. Radial Gradient: radial-gradient()
+
+💗circle ke form mein color change
+1)background: radial-gradient(shape size at position, color1, color2, ...);
+background: radial-gradient(circle, red, yellow, green);
+
+🔹 Example 2 (Ellipse):
+2)background: radial-gradient(ellipse, lightblue, darkblue);
+📍 Use When:
+
+Tumhe ek "spotlight effect" chahiye ho.
+Buttons, cards, image backgrounds mein dikhne mein awesome lagta h
+
+✅ 3. Conic Gradient → Chakra jaise color ghoomta hai (angle-based)
+💗Colors ek circle ke center se ghoomte hue change hote hain (jaise pie chart).
+syntax
+🟢background: conic-gradient(red, yellow, green, blue);
+Pie charts, clocks, meters, stylish circular loaders ke liye.
+💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥
+✅ Bonus: Repeating Gradients
+1)background: repeating-linear-gradient(to right, red, yellow 10px, red 20px);
+🔸 Red and yellow bar bar repeat honge → Stripe pattern banega.
+
+2)background: repeating-radial-gradient(circle, red, yellow 10px, red 20px);
+🔸 Center se circular stripe pattern banega.
+
+Gradient Type                        	Looks Like               	                              Use For
+Linear	                                Straight color change	                                 Buttons, sections
+Radial                                  Circular color  spread                                   Cards, spotlight effect
+Conic	                                 Rotating color wheel	                                 Charts, meters
+Repeating	                             Repeated patterns	                                     Stylish stripes, backgrounds
+

@@ -1,0 +1,106 @@
+/*clip-path*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    
+    height: 100vh;
+    background-color: hsl(0, 0%, 91%);
+    display: grid;
+    place-items: center;
+    
+}
+
+.card{
+    width:350px;
+    height: 350px;
+    box-shadow: 0px 0px 1px 10px darkslategrey;
+  perspective: 500px;
+/*3D depth create karta hai children ke transforms ke liye.
+Chhota value (e.g., 400px) → zyada dramatic 3D.
+ Bada value (e.g., 1200px) → subtle/flat 3D.*/
+
+    &:hover .card-inner{
+        transform: rotatey(180deg);
+
+    }   
+}
+
+.card-inner{
+    width: 100%;
+    height: 100%;
+    position: relative;
+   transform-style: preserve-3d;  
+   /*Ye parent element pe lagta hai,*/
+   /*⚠️ Important:
+  🟢transform-style sirf un parents pe kaam karta hai jinpe transform applied hai ya transform 
+  hone wale hain. 
+  🟢Perspective bhi parent ya uske upar ke ancestor pe hota hai (taaki 3D effect dikhe).*/
+   transition: transform 2s linear;
+    cursor: pointer;
+}
+
+.card-front,
+.card-back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card-front{
+    background-image: url("buterfly2.jpg");
+   
+    }
+
+.card-back{
+    background-image: url("buterfly1.jpg");
+    transform: rotateY(180deg);
+    /*clip-path ke through hum image ka shape change kar sakte hai*/
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+
+}
+/*****somthing different*****************/
+h1{
+    align-items: center;
+    font-weight: bold;
+    font-size: 55px;
+    text-transform: uppercase;
+    text-shadow: 1px 2px 3px rgba(236, 247, 76, 0.616);
+    position: relative;
+    overflow: hidden;
+}
+    
+    h1::before{
+        content: "Css Clip Path ....";
+        position:absolute ;
+        top: 0px;
+        left: 0px;
+        width: 40%;
+        color: #e9b824;
+        text-transform: uppercase;
+        border-right: 4px solid #e9b824;
+        animation: color-change 3s linear infinite ;
+        animation-direction: alternate;
+        
+    }
+
+
+    @keyframes color-change{
+    0%{
+        width: 0;
+    }
+
+    50%{
+        width: 100% ;
+    }
+    100%{
+        width: 0;
+    }
+}

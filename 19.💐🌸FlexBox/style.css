@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: aliceblue;
+}
+
+#main-heading{
+    text-align: center;
+    font-size: 30px;
+    text-transform: uppercase;
+    margin: 40px;
+}
+ .flex-container{
+    color: aliceblue;
+    width: 60%;
+    height: 400px;
+    padding: 40px;
+    margin: 0 auto;
+    box-shadow: 0px 1px 4px 6px rgb(246, 98, 6)  , 0px 0px 6px 9px palevioletred;  ;
+    background: linear-gradient(to right top ,palevioletred , rgba(185, 19, 185, 0.637));
+    /*💗💗💗💗💗💗flexbox container properties💗💗💗💗💗💗*/
+    display: flex;/* flexbox start*/
+    flex-direction:row; /*direction set karne ke liye */
+  justify-content:space-between;
+        align-items:self-start; /*box ko kaha align karna h*/
+    flex-wrap: wrap; /* Jagah kam ho to next line me chala jaye */
+   /* align-content: center; flex-wrap: property use karne pe hi align content walla property use kar sate h
+   otherwise kaam nahi karega aur iske through are box center mai aa jayenge*/
+    
+
+} 
+.item{
+    width: 100px;
+    height: 100px;
+
+   /* aspect-ratio: 1; iske through hum jitna width denge utna hi hight bhi ho jayega */
+    box-shadow: 0px 1px 4px 2px rgb(246, 98, 6) , 0px 1px 4px 2px orangered ;
+    background: linear-gradient(to right top , darkblue,rgb(244, 5, 124));  
+    display:grid;
+    place-items: center;
+}
+.item-2{
+    flex-grow: 1;/* jitna bhi available space hoga sab le lega*/
+    flex-shrink: 4;/*inspect karne pe shrink hota jayega*/
+     
+}
+.item-1{
+    flex-grow: 1;/*Extra space me kitna bada hoga item.*/
+    
+}
+.item-3 {
+    flex-grow: 1;
+    /*flex-basis:200px individual box ka size choota bada kar sakte h iske through*/
+    flex-basis: 150px;
+   
+}
+.item-4{
+    flex-grow:1;
+    align-self: center;
+
+}
+.item-5 {
+    
+    flex-grow: 1;
+         align-self:center;/* indivisual box ko arrenge karne ke liye*/
+}
+/****************Another flex box**********************/
+.flex-container1{
+    width: 60%;
+    height: 700px;
+    border: 2px double orangered;
+    padding: 50px;
+    margin: 50px auto;
+    box-shadow: 0px 0px 10px 5px orangered,0px 0px 6px 8px lightcoral;
+    background: linear-gradient(to right top, palevioletred, rgba(185, 19, 185, 0.637));  
+   /********flexbox container*******************/ 
+    display: flex;
+    flex-direction:column;
+       flex-wrap: wrap;
+       align-content:space-around; 
+       justify-content:center;
+       align-items:stretch;
+
+}       
+.flex{
+    margin: 30px;
+    padding: 10px;
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(to bottom right,darkblue ,rgb(244, 2, 131));
+    box-shadow: 0px 0px 5px 3px orangered, 0px 0px 4px 4px lightcoral;
+   display: grid; 
+   place-items: center;
+}
+.flex-3{
+    flex-grow:1;
+}
+.flex-2{
+    flex-shrink: 3;
+    flex-basis: 150px;
+    align-self:flex-end;
+}
+

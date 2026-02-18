@@ -1,0 +1,50 @@
+kisi bhi Box model mai sabse pehle content hota h 
+✨content ✨ padding ✨margin
+
+/*****hum single-single bhi likh sakte hai like
+.border-width:14px;
+.border-style:solid;
+.border-color:red;
+border-top:10px solid blue;
+border-bottom:10px double red;
+border-left:10px dotted pink;
+*********/
+hum aise bhi likh sakte hai like
+💗border-top-width:15px;
+💗border-top-style:double;
+💗border-top-color:red;
+✨✨✨✨✨✨✨✅ 2. Padding (Content ke bahar ka gap)💖💖💖💖💖💖
+👉 Padding  = content aur border ke beech ka andar ka gap hota hai.
+/*top,right,bottom,left*/
+
+💗
+|   Border   |
+|  Padding   |
+| "Content"  |
+|  Padding   |
+|   Border   |
+
+✅ 3. Border (Dabba ki boundary)
+Border dabbe ke chaaro taraf hoti hai — ek line ki tarah.
+
+✅  4. Margin (Bahar ka gap)
+Margin doosre elements ke saath bahar ka gap banata hai.
+
+✨✨✨ box-sizing: border-box; ka use
+👉 Tumhara width jo tum doge, usme hi sab kuch aajayega (content + padding + border)
+Matlab dabba ka size fix ho jata hai.
+
+|<---------- Margin ---------->|
+  |<------- Border -------->|
+    |<---- Padding ----->|
+      [   Content here   ]
+    |<---- Padding ----->|
+  |<------- Border -------->|
+|<---------- Margin ---------->|
+
+🔁 Summary Chart (Easy Table):
+Layer	Kya karta hai	CSS Property Example
+Content	Jisme text/image hota hai	width, height
+Padding	Content aur border ke beech gap	padding: 10px
+Border	Bahar ki boundary	border: 2px solid red
+Margin	Bahar ka gap doosre elements se	margin: 20px

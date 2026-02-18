@@ -1,0 +1,141 @@
+/*We study about all these topic
+1)Text Alignment
+2)Text Decoration
+3)Text Transform
+4)Text Spacing
+5)Text Shadow*/
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
+
+body{
+    width:50rem ;
+    
+}
+h1{
+    font-family: "Funnel Display", sans-serif;
+    text-align: center;
+    margin: 20px;
+    font-variant: small-caps;
+    text-align: center; /*Aligns text inside a block */
+    text-decoration-line: underline;
+    text-decoration-color: hotpink;
+    text-decoration-style:dotted;
+    text-decoration-thickness: 15px ;/*style ka motapa aur patla bnane ke liye*/
+
+}
+
+.lorem{
+    font-size: 16px;
+    background-color: rgba(8, 87, 61, 0.834);
+    color: aliceblue;
+        width: 35vw;
+        border: 3px solid red;
+        display: grid;
+        place-items: center;
+        margin: 23px auto;
+        padding: 20px;
+        position: relative;
+        top:30px;
+        text-indent:40px; /*Adds space at the beginning of the first line.*/
+        letter-spacing: 1.5px;
+        word-spacing:1px;
+        line-height: 1.5; /*line ke bichh ka space*/
+
+    }
+    .tag{
+        text-transform:uppercase; /*changes the case of text */
+        position: relative;
+        top:30px;
+        left:24%;
+        text-decoration: none;
+       text-shadow: -2px -1px 10px rgba(32, 226, 6);   
+       font-size: 30px; 
+       font-weight: 600;
+       color: rgba(14, 14, 206, 0.71); 
+        
+    }
+
+    p::first-letter{ /*first letter ko decoret karne ke liye use kiya jata h */
+
+        text-transform: uppercase;
+        font-size: 40px;
+        font-weight: 600;
+        color: #d70909;
+      /*  text-decoration-line:underline;
+        text-decoration-style: wavy;  */
+
+    }
+    .tag:hover{
+        color: orangered;
+    }
+    .smile:hover{
+        text-decoration: none;
+        font-size: 40px;
+        color: #d70909;
+    }
+    .smile{
+        text-decoration: none;
+        font-size: 2rem;
+    }
+
+.container p{
+   
+   /*  width: 30vmin;
+     height: 40vmin;*/
+     width: 250px;
+    border: 5px solid green;
+    position: absolute;
+    left: 50em;
+    bottom: 10em;
+ /*   text-indent: 50px; Paragraph ki first line ke start me space deta hai.*/
+    letter-spacing:2px;
+    word-spacing: 1px;
+    line-height: 1.5;
+
+    white-space:nowrap; /* ek line me text */
+        overflow: hidden;/* jo bahar nikalta hai wo cut ho*/
+        text-overflow: ellipsis;/* jo cut hua uski jagah ... */
+    overflow-wrap:break-word;
+}
+     .container p::first-letter{
+        font-size: 30px;
+        color: rgb(137, 245, 4);
+     }
+
+/*🟢white-space:pre=
+⭕Spaces preserve hote hain (jitne diye utne dikhte hain).
+💥💥Wrapping disable ho jaata hai → text box ke bahar nikal jaata hai.
+🟢 white-space: pre-wrap;
+⭕Spaces preserve hote hain.
+⭕Wrapping allow hota hai → agar box chhota hai,
+to text next line me shift ho jaayega.
+🟢white-space: pre-line;
+⭕Line breaks preserve hote hain.
+⭕Spaces collapse ho jaate hain (jitne bhi do, ek hi count hoga).
+
+✨💥💥(Line break dikh raha hai, lekin multiple spaces gayab ho gaye → sirf ek space dikh raha hai)
+*/
+
+.text-overflow{
+    width: 200px;
+        border: 1px solid;
+       /* white-space:nowrap;*/
+       overflow:hidden;
+       /* text-overflow: ellipsis; */
+
+        position: relative;
+        bottom: 600px;
+        overflow-wrap: break-word; /*lambe word ko next line mai bhej deta hai*/
+        
+        
+}
+/*✅ white-space: nowrap;→ text ek line me ho (wrapoff).
+ ✅ overflow: hidden;→ extra text container ke andarhi cut ho.
+  ✅ Fixed width (jaise width:200px; ) → taaki browser ko pata chale ki box ke bahar text ja raha hai.*/
+
+  .text-overflow::first-letter {
+    font-size: 40px;
+    color: palegreen;
+    font-weight:1000;
+
+
+  }

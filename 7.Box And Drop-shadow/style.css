@@ -1,0 +1,98 @@
+h1{
+    color: palevioletred;
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+    text-shadow: 1px 2px 7px orangered;
+    font-style: italic;
+
+}
+body{
+    background-color: black;
+    color: white;
+    display: grid;
+    place-items: center;
+
+}
+.shadow{
+    width: 200px;
+    height: 200px;
+    border: 3px solid palevioletred;
+    border-radius: 50%;
+    background-color: palevioletred;
+    margin-top: 70px;
+    position: relative;
+    right: 200px;
+    /* Box Shadow*/
+    box-shadow:  0px 0px 100px 50px #ffb000;
+    /*offset x ,offset y ,blurred , spread-radius , color */
+}
+.shadow1{
+    width: 150px;
+        height: 150px;
+        border: 3px solid palevioletred;
+        border-radius: 50%;
+        background-color: palevioletred;
+        margin-top: 70px;
+        position: relative;
+        bottom: 250px;
+        left: 300px;
+        /*do color ka mixture */
+        /* box-shadow: 0px 0px 100px 50px red, 0px 0px 100px 50px  blue; */
+        box-shadow: 0px 0px 100px 70px red , 0px 0px 0px 90px blueviolet, 0px 0px 50px 110px hotpink;
+       
+        text-align: center;
+        place-items: center;
+        display: grid;
+    }
+
+.button {
+    width: 150px;
+    background: #008CBA;
+    color: white;
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    bottom: 400px;
+    border-radius: 200px;
+    box-shadow: 0px 0px 10px 5px #ffb000 ,inset 0px 0px 0px 18px red;
+}
+.button:hover{
+    box-shadow: 0px 0px 10px 10px red, 0px 0px 20px 10px blueviolet, inset 0px 0px 20px 10px hotpink;
+}
+
+/*💗💗💗💗💗💗💗💗💗💗💗💗 Drop Shadow💗💗💗💗💗💗💗💗💗💗💗💗💗*/
+
+.shadow2 {
+    width: 200px;
+    height: 200px;
+    border: 3px solid rgb(72, 120, 99);
+    border-radius: 50%;
+    background-color: seagreen;
+    margin-top: 70px;
+    position: relative;
+    bottom: 50px;
+   /* filter: drop-shadow(0px 0px 50px rgb(6, 182, 231)); */
+        filter: drop-shadow( 2px 2px 25px red) drop-shadow(2px 2px 25px blue);
+
+    /* filter: drop-shadow(offsetX offsetY blurRadius color); */
+}
+    
+
+.image{
+    width: 500px;
+    height: 500px;
+    filter: drop-shadow(2px 2px 25px red) drop-shadow(2px 2px 20px blue) drop-shadow(2px 2px 100px rgba(0, 255, 195, 0.575)) ;
+
+}  
+
+.image1 {
+    width: 500px;
+    height: 500px;
+   /* filter: drop-shadow(2px 2px 25px red) drop-shadow(2px 2px 25px blue) ; */
+
+    filter: drop-shadow(2px 2px 25px rgba(255, 0, 0, 0.366)) drop-shadow(2px 2px 50px rgba(98, 0, 255, 0.656))
+
+}

@@ -1,0 +1,54 @@
+/*
+1)column-count
+2)column-gap
+3)column-rule
+4)column-fill
+*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Playwrite+AU+QLD:wght@100..400&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
+
+.container{
+  
+    text-align: center;
+    display: grid;
+    place-items: center;
+    padding: 30px;
+    
+}
+h1{
+    font-size: 40px;
+    font-weight: 600;
+    color:darkblue;
+    letter-spacing: 1px;
+    margin: 50px;
+    font-style: italic;
+}
+h1::after{
+    content: "";
+    border:4px solid red;
+    width: 18%;
+    position: absolute;
+      top: 120px;
+      left: 620px;
+}
+/*column-count:3,4,5 kuchh bhi 
+column-rule:2px solid red; horizontal line ke liye betwwen colunm*/
+
+p{ 
+    width: 750px;
+    font-size: 20px;
+    font-weight: 500px;
+    font-style: italic;
+    column-count: 3; /*for creating column poem type figure*/
+    column-rule: 6px solid red;
+    column-gap: 70px;/**for creating gap between column***/
+    column-rule-color: darkblue;
+    column-rule-style:outset; /*column ko decoret karne ke liye*/
+    text-align:justify; /*jayda space jo occupied karta h kuchh text usko sahi karne ke liye*/
+    
+
+}

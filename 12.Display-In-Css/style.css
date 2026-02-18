@@ -1,0 +1,63 @@
+/*1) Block-Level Element
+2) Inline Element
+3) Inline-Block element 
+*/
+h1{
+    color: crimson;
+    text-align: center;
+    background-color: antiquewhite;
+}
+p{
+    font-size: larger;
+    background-color: crimson;
+    padding: 20px;
+}
+a{
+    /* width: 600px; width ya hight hum inline element mai nahi de sakte hai */
+
+    color: rgb(233, 206, 215);
+    list-style: none;
+    text-decoration: none;
+    font-size: large;
+    font-weight: bold;
+    margin: 20px;
+    box-shadow: inset 0px 0px 40px 30px crimson;
+    border-radius: 30px;
+   padding: 10px;
+   margin: 20px;
+
+}
+a:hover{
+    
+    color: crimson;
+    box-shadow: inset 0px 0px 40px 10px rgb(171, 242, 4);
+    filter: drop-shadow(0px 0px 10px blue);
+
+}
+span{
+    /*inline element pe width, hight, margin ,padding work nahi karta h 
+  margin,padding left right ka use kar sakte hai but top bottom ka nahi  */
+
+    text-align: left;
+    margin: 40px;
+    background-color: coral;
+    /*iss problem ko solve karne ke liye we used Display:inline-block
+    See how we use this and handle this problem 😎😎😎*/
+     display: inline-block;
+     margin: 20px;
+     padding: 20px;
+
+}
+.inline-block-element{
+  /*  width: 200px; width,height margin kuchh bhi use nahi kar sakte h in inline block element mai */
+
+     /* margin-top: 20px; abhi hum use nahi kar sakte h margin ko but */
+
+    display: inline-block; /*aab hum margin, padding ,height,width sab kuchh aaram se use kar sakte h */
+    margin: 40px;
+    width: 160px;
+    height: 20px;
+    padding-top: 10px;
+     
+
+}

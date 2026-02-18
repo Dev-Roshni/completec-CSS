@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    width: 100vh;
+    background-color: black;
+    color: white;
+}
+/*we study :is(), :where(), :not(), :has()*/
+:is(ul) li{
+    color: hotpink;
+
+}
+.container{
+    h1{
+    color: purple;
+    font-size: 35px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    word-spacing: 3px;
+  /* text-orientation: upright; keeps each letter upright */
+    writing-mode: vertical-lr;/*for verticall text flows*/
+    transition:all 2s linear;
+    padding: 10px;
+    background-image: url("cenderela.avif");
+    width: 350px;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    margin: 20px;
+
+    &:hover{
+        color: palevioletred;
+        transform: rotatey(180deg);
+        /*transform: translate(300px);*/
+    }
+  
+    }
+    & p{
+        width: 500px;
+        font-size: 20px;
+            font-weight: 400;
+            letter-spacing: 2px;
+            word-spacing: 3px;
+    }
+}
+.hero ul{
+   display: flex;
+   gap: 80px;
+   position: relative;
+   bottom: 520px;
+   left: 700px;
+   font-weight: 500px;
+   font-size: 22px;
+   letter-spacing: 2px;
+   word-spacing: 3px;
+}
+   .hero p{
+    width: 800px;
+    column-count: 3;
+        /*for creating column poem type figure*/
+        column-rule: 12px solid red;
+        column-gap: 100px;
+        /**for creating gap between column***/
+        column-rule-color: darkblue;
+        column-rule-style:groove;
+        /*column ko decoret karne ke liye*/
+        text-align:center;
+        /*jayda space jo occupied karta h kuchh text usko sahi karne ke liye*/
+        position: relative;
+        bottom: 370px;
+        left: 700px;
+        font-size: 23px;
+        letter-spacing: 3px;
+        word-spacing: 3px;
+        padding: 20px;
+        margin: 10px;
+        background-color: rebeccapurple;
+
+   }
+   .grid a{
+    display: inline-block;
+    margin-top: 30px;
+    font-size: 25px;
+    padding: 20px;
+   }
+    /*****************************section 2**************************/

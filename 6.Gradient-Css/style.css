@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+            background-image: linear-gradient(to top right ,
+                        rgba(216, 112, 147, 0.4) 85%,
+                        rgba(255, 0, 255, 0.4) 20%,
+                        rgba(0, 139, 139, 0.4)),
+                        url("mermaid.jpg");
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        
+}
+
+h1{
+    width: 150px;
+    height: 150px;
+    border: 2px solid blue;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    border-radius: 50%;
+    margin: 100px auto;
+  /* background-image: linear-gradient(to bottom left,
+                #051937, #004d7a, #008793, #00bf72, #a8eb12, pink,rgba(220, 220, 12, 0.83));*/
+                
+        background-image: repeating-linear-gradient(to right top, orange, rgba(237, 237, 8, 0.932) 16px , red 30px); 
+
+
+ }
+section{
+    width: 30%;
+    height: 40vh;
+    border: 3px solid black;
+    position: relative;
+    bottom: 200px;
+     
+/*    background-image:radial-gradient(circle, red, yellow 60px, green ); */
+    background-image: linear-gradient(to left bottom,
+                #051937, #004d7a, #008793, #00bf72, #a8eb12, pink);
+
+     text-align: center;
+     place-content: center;
+
+}
+
+.click:hover{
+                background-image: radial-gradient(circle, rgb(245, 3, 229) 30%, darkblue);
+}
+.hero{
+    width: 200px;
+        height: 200px;
+        border: 3px solid black;
+        position: relative;
+        bottom: 400px;
+        margin: 25px auto;
+        background: conic-gradient(red 6%, yellow 12%, green 18%, blue 24%,hotpink 36%,#004d7a 50%,
+            #008793 55%,salmon 65%, springgreen 80% , rgb(244, 3, 132) 95%);/* Colors ek circle ke center se ghoomte hue change hote hain*/
+        text-align: center;
+        place-items: center;
+        display: grid;
+        font-size: 25px;
+        color: springgreen;
+
+        &:hover{
+            background-image: conic-gradient(rgb(245, 3, 229) 0% 30%, darkblue 30% 50%, rgb(223, 104, 91) 50% 70%,yellow 70% 90%);
+        }
+    }
+
+
+.hero1{
+    width: 200px;
+        height: 200px;
+        border: 3px solid black;
+        position: relative;
+        bottom: 620px;
+        left: 280px;
+        margin: 25px auto;
+    background: conic-gradient(red 0% 25%, yellow 25% 50%, green 50% 75%, blue 75% 100%); 
+          text-align: center;
+          place-items: center;
+          display: grid;
+          font-size: 24px;
+
+}
+.hero2{
+    width: 200px;
+        height: 200px;
+        border: 3px solid black;
+        position: relative;
+        bottom: 620px;
+        left: 280px;
+        margin: 25px auto;
+        text-align: center;
+        place-items: center;
+        display: grid;
+        font-size: 24px;
+    background: repeating-linear-gradient(to right top, rgb(219, 80, 126) 20px, yellow 50px);
+     color: palevioletred;
+    & p{
+        font-size: 18px;
+        color: white;
+    }
+      
+    &:hover{
+   background:repeating-radial-gradient(circle, red 30px, yellow 50px);
+    }
+}

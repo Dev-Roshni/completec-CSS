@@ -1,0 +1,63 @@
+🔷 CSS list-style Property – Simple
+
+👉Explanation
+🔸 Kya karta hai?
+list-style property ka use HTML list items (<ul>, <ol>, <li>) ke style ko control karne ke liye hota hai — jaise ki:
+
+🟡Bullet ya number ka type
+
+🟢Bullet ki image
+
+🔴Bullet ki position
+
+Ye mainly unordered lists (<ul>) aur ordered lists (<ol>) par apply hota hai.
+
+🔷 3 Main Parts of                                               list-style Property
+👉Property	                                                      Kaam kya karta hai
+list-style-type	                                                  Bullet ya number ka type define karta hai
+list-style-image                                                  Bullet ki jagah image use karta hai
+list-style-position                                               Bullet list item ke text ke saath ya uske bahar hota hai
+
+🔶 1. list-style-type – Bullet ya Number ka type
+Ye define karta hai ki list ke bullet ya number kis tarah ke honge.
+
+✅ Syntax:
+ul {
+  list-style-type: square;
+}
+
+✅ Common Values:
+For unordered list (<ul>):
+
+disc (●) – default
+
+circle (◯)
+
+square (■)
+
+none – koi bullet nahi
+For ordered list (<ol>):
+decimal – 1, 2, 3...
+lower-alpha – a, b, c...
+upper-alpha – A, B, C...
+lower-roman – i, ii, iii...
+upper-roman – I, II, III...
+
+🔶 2. list-style-image – Bullet ke jagah image
+✨✨Aap apni bullet ke jagah koi image bhi use kar sakte ho.
+ul {
+  list-style-image: url('star.png');
+}
+
+🔴Agar image load nahi hoti, to list-style-type wala bullet dikhai deta hai.
+
+🟢Aap image ko 20px × 20px size mein bana ke use karo for best result.
+
+🔶 3. list-style-position – Bullet ki position
+🔴Ye define karta hai ki bullet text ke andar hoga ya bahar.
+👉syntax
+ul {
+  list-style-position: inside;
+}
+
+

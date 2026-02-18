@@ -1,0 +1,92 @@
+body{
+    width: 100vw;
+    height: 100vh;
+    background: #222;
+       
+
+}
+h1{
+    font-size: 35px;
+    text-transform: uppercase;
+    color: cadetblue;
+    text-align: center;
+    filter: drop-shadow(0px 0px 22px cadetblue);
+    margin-bottom: 100px;
+}
+.container{
+    width: 420px;
+    aspect-ratio: 1;
+    background-color: coral;
+    display: flex;
+        place-items: center;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+            left: 200px;
+            border-radius: 10%;
+            perspective: 800px;
+}
+.card{
+    width: 350px; 
+    height: 350px;
+    box-shadow: 0px 0px 1px 10px darkcyan;
+    aspect-ratio: 1;
+    margin: 30px;
+    transition: all 2s linear;
+    display: flex;
+        align-items: center;
+        justify-content: center;
+  /* backface-visibility: hidden; hide backside when rotated away */
+    transform-style: preserve-3d;
+    transition: transform 2s linear ;
+   
+
+}
+.card:hover {
+    /* transform: translatez(150px); through perspective ye thora sa aage aa jayega*/
+    transform: rotatey(180deg);
+        /*perspective(300px)* hum under bhi sepretly perspective ko 
+   defined kar sakte h*/
+}
+/*Rule: Small value=zyada depth,
+big value=kam depth. Example: perspective: 300px;
+→ strong 3D effect Example: perspective: 1500px;
+→ light 3D effect*/
+.card-side{
+    position: absolute;
+    width: 100vw;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+.card-front{
+    background: url("cenderela.avif");
+    background-position: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+        transition-timing-function: linear;
+
+   
+}
+.card-back{
+    width: 100%;
+    height: 100%;
+    background: url("cenderella-3.jpg");
+    background-position: center;
+        background-size: cover;
+        transform: rotatey(180deg);
+      /*  transform-origin: right center ;*/
+               
+}
+
+/*****************************************************
+3️⃣ Key Points Agar aap right side se flip chahte ho →
+💎 ->transform-origin: right center;
+🔴Agar left side se flip chahte ho → left center:
+👉🏻Agar top se flip chahte ho → transform-origin: center top;
+💗Agar bottom se flip chahte ho → transform-origin: center bottom;
+
+Direction control ka secret=transform-origin+positive/negative rotate values********************
+************************************************/

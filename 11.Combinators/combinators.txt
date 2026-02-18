@@ -1,0 +1,97 @@
+🌐 What is a Selector?
+Selector ek tarika hai HTML element ko select karne ka jiske liye hum CSS style apply karte hain.
+Example:
+p {
+  color: red;
+}
+➡️ Yahan p selector hai, jo sabhi <p> elements ko red kar dega.
+
+💎1). Basic Selectors
+(a) Universal Selector (*)
+🟢Sabhi elements ko select karta hai.
+* {
+  margin: 0;
+  padding: 0;
+}
+
+(b) Type Selector (element/tag name)
+🟢Specific tag ko select karta hai.
+h1 {
+  color: blue;
+}
+
+(c) Class Selector (.classname)
+🟢class attribute ke basis pe select karta hai.
+.intro {
+  font-size: 18px;
+}
+
+(d) ID Selector (#idname)
+🟢id attribute ke basis pe select karta hai (unique hona chahiye).
+#main {
+  background: yellow;
+}
+
+💥💥💫 2. Group & Combination Selectors
+(a) Grouping Selector (,)
+🟢Ek hi style multiple selectors pe apply karne ke liye.
+h1, h2, p {
+  font-family: Arial;
+}
+
+(b) Descendant Selector (space)
+🟢Ek element ke andar ke child elements ko select karta hai (chahe nested kitna bhi ho).
+div p {
+  color: green;
+}
+➡️ Yahan div ke andar ke sabhi <p> ko select karega.
+
+c) Child Selector (>)
+🟢Sirf direct child ko select karta hai.
+div > p {
+  color: red;
+}
+
+d) Adjacent Sibling Selector (+)
+🟢Ek element ke immediate next sibling ko select karta hai.
+
+(e) General Sibling Selector (~)
+🟢Ek element ke baad aane wale sabhi siblings ko select karta hai.
+h1 ~ p {
+  color: orange;
+}
+
+💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥💥
+💎 4. Pseudo-classes (:)
+a:link { color: blue; }      /* unvisited */
+a:visited { color: purple; } /* visited */
+a:hover { color: red; }      /* mouse hover */
+a:active { color: green; }   /* click hone par */
+
+
+(b) Structural
+p:first-child { color: red; }      /* pehla child */
+p:last-child { color: blue; }      /* last child */
+p:nth-child(2) { color: green; }   /* dusra child */
+p:nth-of-type(2) { color: orange; }/* same type ka dusra element */
+
+💎 5. Pseudo-elements (::)
+(a) ::first-line
+p::first-line {
+  font-weight: bold;
+}
+
+(b) ::first-letter
+p::first-letter {
+  font-size: 30px;
+  color: red;
+}
+
+(c) ::before and ::after
+🟢Extra content add karne ke liye.
+h1::before {
+  content: "🔥 ";
+}
+h1::after {
+  content: " 🎉";
+}

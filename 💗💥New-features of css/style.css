@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    width: 60vh;
+    height: 100vh;
+}
+
+h1 {
+    padding: 40px;
+    text-align: left;
+    font-size: 35px;
+    text-transform: uppercase;
+    margin-top: 50px;
+    color: white;
+    filter: drop-shadow(0px 0px 30px rgb(246, 3, 52)) drop-shadow(0px 0px 20px orange);
+    position: relative;
+    top: 100px;
+    left: 80px;
+    letter-spacing: 2px;
+    word-spacing: 5px;
+
+}
+
+/**** pseudo element using before pseudo element hum bina html mai change kiye 
+aapne text ke aage kuchh aur bhi likh sakte h ::before and same fore ::after ***************/
+h1::before {
+    content: "We study about";
+    position: absolute;
+    bottom: 80px;
+    left: 20px;
+    font-size: 20px;
+    color: crimson;
+    letter-spacing: 2px;
+}
+
+h1::after {
+    content: "";
+    position: absolute;
+    left: 250px;
+    bottom: 80px;
+    width: 18%;
+    border: 4px solid blue;
+
+}
+
+.container {
+    margin: 50px;
+    width: 400px;
+    position: relative;
+    top: 70px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+}
+  /*logical properties(inline and block) */
+  
+.image {
+   /* border: 5px solid darkblue;
+    border-top : 5px solid purple;
+    border-bottom: 5px solid purple; 
+   👇 if we want ki hum sabhi border ko alaag alaag na describe kar ke ek sath properties dena chahte h to we use this*/
+     border-inline: 5px solid purple ;
+     border-block: 5px solid yellow;
+    position: relative;
+    left: 700px;
+    bottom: 220px;
+    transition: transform 2s linear;
+    transform-style: preserve-3d;
+    perspective: 500px;
+    display: inline-block;
+        width: 260px;    
+
+}
+.image:hover {
+    /* transform: scale(0.6);*/
+    transform: rotatey(360deg);
+}
+/*********css nesting*******************/
+
+.hero-content{
+     & h2{ 
+        text-align: left;
+        font-size: 30px;
+        position: relative;
+            bottom: 650px;
+            left: 1100px;
+            border-block: 5px solid darkblue;
+            padding: 10px;
+            text-align: center;
+            letter-spacing: 2px;
+            filter: drop-shadow(0px 0px 3px crimson);
+            width: 370px;
+            letter-spacing: 2px;
+                word-spacing: 5px;
+                /*& ka use nested CSS*/
+               &::before{
+                    content: "*👉";
+                    color: yellowgreen;
+                }
+
+    }
+    /*👉🏻Example without & (normal CSS)
+    Without &
+        button:hover {
+            background: blue;
+        }
+            After &
+
+           👉🏻  button {
+             color: white;
+             &:hover {
+             background: blue; Ye button: hover ban jaayega
+            }
+             } */
+      p{
+        margin: 35px;
+            width: 400px;
+            position: relative;
+            bottom: 650px;
+                left: 1070px;
+            font-size: 18px;
+            letter-spacing: 1px;
+            word-spacing: 5px;
+            color: rgb(234, 6, 255);
+    }
+}
+
+.link {
+    width: 180px;
+    display: inline-block;
+    /*ye inline element h so that ispe width, hight, padding use nahi ho sakta h islliye hum
+    display: inline-block property use karenge*/
+    text-decoration: none;
+    text-align: center;
+    border: 4px solod white;
+    background-color: azure;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px;
+    box-shadow: 0px 0px 20px 10px rgba(238, 5, 51, 0.866), 0px 0px 20px 15px rgb(10, 10, 201);
+     position: absolute;
+     bottom: 250px;
+     left: 50px;
+     /*css nesting use*/
+     &:hover{
+        color: rgb(228, 22, 218);
+            background-color: plum;
+
+     }
+     &:visited{
+        color:olive ;
+        /*anchor tag ka color change ho jayega click karne ke baad*/
+     }
+     &:active{
+        color: #f31559;
+        /*click kare rakhe rehne pe text ka color change ho jata hai*/
+     }
+}

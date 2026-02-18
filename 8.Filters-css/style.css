@@ -1,0 +1,75 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+}
+section{
+    width: 50vh;
+    display: grid;
+    place-items: center;
+    position: relative;
+        left: 500px;
+ /*   box-shadow: 0px 0px 30px 30px red,0px 0px 30px 40px hotpink; */
+    filter: drop-shadow(2px 2px 25px red) drop-shadow(2px 2px 25px blue);
+   /* filter: grayscale(); color ko blackinwhite kar deta h*/
+   /* filter: brightness(110%); britghtness bdhane ke liye*/
+   filter: contrast(200%);/*color aur jayda ubhar ke aa jata h */
+   filter: saturate(210%) invert(0) brightness(80%) grayscale(10%);/* saturation use for Image ke colors ko strong ya dull banata hai. grayscal image ko black and white mai conver kar deta h */
+   margin-bottom: 30px;
+    
+}
+.image{
+    width: 50vh;    
+}
+.image1{
+    width: 50vh;
+}
+.section1{
+    filter: hue-rotate(290deg);
+    /* using hue-rotate image ka original color change kar ke kuchh aur color bhi set kar sakte h through this property*/
+  
+   /* filter: sepia(80%); image ko purana look dene ke liye */
+    /* filter: invert(80%); image ko exray look deta h */
+filter: brightness(110%) hue-rotate(180deg) saturate(200%);
+/*ek sath multiple effect use kar sakte h */
+
+}
+.section2{
+    filter: saturate(1000%);
+    /*saturate ke through image ke color ko aur jayda strong bna sakte h means jo color
+    image mai use ho raha h use aur jayda focuse mai laa deta h */
+    filter: hue-rotate(280deg) brightness(150%) saturate(200%) ;
+    filter: drop-shadow(10px 20px 20px red) drop-shadow(250px 30px 60px rgba(190, 16, 135, 0.722)) drop-shadow(0px 0px 50px orangered);
+
+}
+.image2{
+    width: 50vh;
+    position:relative;
+    bottom: 700px;
+    right: 400px;
+
+}
+.gradient{
+    width: 300px;
+    height: 300px;
+    border: 5px solid #f2eded;
+    position: relative;
+    bottom: 750px;
+    left: 0px;
+    margin: 50px;
+    background-image: linear-gradient(to top right,rgba(216, 112, 147,0.4),rgba(249, 125, 2, 0.4),
+    rgba(152, 251, 152,0.4)),
+    url("mermaid.jpg");
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(130%);
+    filter: saturate(150%);
+    filter: hue-rotate(60deg);
+}  
+/*
+1) filter: grayscale(70%)
+2) filter: brightness(130%);
+*/

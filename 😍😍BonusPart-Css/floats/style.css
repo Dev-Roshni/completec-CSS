@@ -1,0 +1,71 @@
+/*😍😍💫💫Bonus part of css💫💫💥💥*/
+/*1)Float
+2)css clip path
+3)Css Aos plugin
+4)Css Shape Divider
+5)Scroll Bar Styling
+6)Website Reference
+*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #fff;
+    
+}
+header{
+    width: 100%;
+    height: 10vh;
+    background-color: #451952;
+    color: #fff;
+
+    a{
+        color:#fff;
+        font:500;
+        font-size: 20px;
+        text-decoration: none;
+    }
+
+    & .logo-brand{
+        width: 30%;
+        line-height: 10vh;
+     /*  background-color: darkcyan; */
+       color: white;
+       float: left;
+       text-align: center;
+
+    }
+     & .container{
+        width: 90vw;
+        margin: 0 auto;
+     }
+
+    & .navbar-nav{
+        width: 70%;
+           /* height: auto;*/
+           line-height: 10vh;
+          /*  background-color: purple;  */
+            float: right;
+            list-style: none;
+            text-align: right;
+
+
+    & ul li{
+        text-decoration: none;
+        list-style: none;
+        display: inline-block;
+        padding:0 50px ;
+        border: inset 3px solid red;
+        /*inset ke through Element andar dhasa hua lagta hai (pressed look).
+        if humne text aling right diya hoa h to humara text right se bilkul chipak jayega 
+        but through inset aisa nahi hoga vo thoda left side shift ho jayega*/
+
+       
+    }
+   }
+    
+}
+
+/********** About float**************/

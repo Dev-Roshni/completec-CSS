@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
+
+/*For custom fonts */
+@font-face{
+    font-family:Roshni-font ;
+    src:url("Dafont/City\ of\ Light.ttf")
+}
+
+body{
+    background-color: black;
+    color: aliceblue;
+}
+h1{
+    text-align: center;
+    font-family: "Funnel Display", sans-serif;
+   font-style: italic;
+   font-variant: small-caps;/*letter ko capital karne ke liye size of the font are not change only font capital letter mai ho jayega*/
+
+   /*font-family: "Roshni-font"; */
+
+}
+.font p{
+    margin: 30px;
+    font-weight: 600;
+    font-size: 20px;
+}
+.font ul{
+    font-family: "Funnel Display", sans-serif;
+    font-size: 20px;
+
+}
+
+/*Custom font in css we generally use Dafont yaha se font choose kar sakte h */
+h2{
+    display: grid;
+    place-items: center;
+    font-variant: small-caps;
+    font-family: "Roshni-font";
+    
+}
+.content{
+    font-size: 2em;
+    font-variant-caps:all-petite-caps;
+    font-variant-ligatures:no-contextual;
+    font-variant-numeric:ordinal;
+    font-variant-position:sub;
+    font-variant-emoji:text;
+
+}

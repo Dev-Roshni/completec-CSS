@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    width: 30vw;
+    background-color:black;
+    color:white;
+}
+#head{
+    position: relative;
+    
+    bottom: -30px;
+    color: plum;
+
+   
+    
+}
+
+h1 {
+    width: 600px;
+    font-size: 45px;
+    text-transform: capitalize;
+    position: relative;
+    top: 70px;
+    left: 80px;
+    text-shadow: 0px 0px 10px blue, 0px 0px 10px yellowgreen, 0px 0px 10px blue;
+    /* box-shadow: inset 0px 0px 0px 20px red , inset 0px 0px 60px 70px yellowgreen; */
+    filter: drop-shadow(0px 0px 30px hotpink);
+    text-transform: uppercase;
+}
+
+.hero {
+    width: 600px;
+    margin-top: 30px;
+    padding: 70px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.hero a {
+    font-size: larger;
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid rgb(239, 234, 234);
+    color: white;
+    background-color: transparent;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    padding: 10px;
+    position: relative;
+    top: 30px;
+    border: 3px solid white;
+    display: inline-block;/*ancher tag is inline element so that hum inline-block property
+    lgaa ke hi width,height use kar sakte h*/
+    width: 180px;
+    text-align: center;
+    /*apply transition property on ancher tag*/
+   transition-property: width,background-color,color;
+    transition-duration: 1s;
+    transition-timing-function: linear;
+    transition-delay: 1s;/* Kitni der baad transition start ho*/
+   /*sabhi ko ek sath use karne ke liye
+      transition: width 2s linear 0.5s  */
+ 
+}
+
+/* 3. transition-timing-function 👉
+ Ye batata hai animation ka speed pattern kaisa ho.
+ linear=You drive at the same speed the whole way. 
+ ease-in=You start slow,then speed up.
+  ease-out=You start fast,then slow down.
+  ease-in-out=You start slow,speed up, then slow down again
+  ease=A natural start-slow → speed-up → slow-down (default).
+
+*/
+
+.hero a:hover{
+   /* font-size: 25px; */
+    width: 280px;
+   color: black;
+   background-color: white;
+
+} 
+/********************animation on image*************/
+.image {
+    position: relative;
+    left: 900px;
+    bottom: 480px;
+    transition: scale 1s linear;
+   /* transition: property duration timing-function delay;*/
+}
+.image:hover{
+    scale: 1.2;
+}
+/*********************************************************/
+.list1 {
+    width: 700px;
+    height: 600px;
+    font-size: 28px;
+    font-weight: 700;
+    position: relative;
+    bottom: 470px;
+    left: 400px;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+   /* background-color: white;*/
+   background-color:black;
+
+    color:/*black*/ white;
+    border-radius: 5%;
+    margin-top: 300px;
+    padding: 50px;
+ /*filter: drop-shadow(0px 0px 60px rgb(252, 2, 85)) drop-shadow(0px 0px 60px blue);
+    box-shadow: inset 0px 0px 10px 30px rgba(245, 5, 125, 0.881); */
+   box-shadow:
+        inset 0 0 40px  rgba(255, 0, 120, 0.3),
+        inset 0 0 80px  rgba(0, 255, 255, 0.2),
+       inset 0 0 30px 20px rgba(255, 0, 120, 0.4),
+      inset  0 0 50px 30px  rgba(0, 255, 255, 0.3);
+   
+
+
+}
+
+.list {
+    font-size: 28px;
+    font-weight: 700;
+    position: relative;
+    bottom: 500px;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    position: relative;
+    bottom: 350px;
+    left: 390px;
+}
+
+.space {
+    height: 30vh;
+}
+
+/*Descendend selector */
+.list1 .list {
+    color: rgb(253, 4, 191);
+}
+
+.container li {
+    list-style: none;
+    text-decoration: none;
+    text-align: left;
+}
+
+div p {
+    color: cadetblue;
+}
+
+.list1 .container li {
+    /*descendent selector */
+    color: olivedrab;
+}
+
+.list1 .container ol>li {
+    /* Child Combinator (>) */
+    color: rgb(254, 4, 108);
+}
+
+.list ul p+li {
+    /*Adjacent Sibling Combinator (+) p ke turant baad vala sibling pe color lagega */
+    color: orangered;
+
+}
+
+.list1 .container ul p~li {
+    /*General Sibling Combinator (~) p ke sabhi direct sibling pe color affect karega */
+    color: lawngreen;
+}
+
+.list1 .container ul p+li {
+    /*Adjacent Sibling Combinator (+) p ke turant baad vala sibling pe color lagega */
+    color: rgb(254, 1, 254);
+}
